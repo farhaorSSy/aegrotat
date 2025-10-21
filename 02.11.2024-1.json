@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Mendez",
+    "age": 101,
+    "address": {
+        "street": "Fields Corner",
+        "city": "Andreaton",
+        "state": "Michigan",
+        "zip": "42435"
+    },
+    "contact": {
+        "phone": "(406)931-5554",
+        "servicePhone": "800749874"
+    },
+    "birthday": "1924-12-07",
+    "ip": "133.16.19.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Than eat able clear specific play.",
+        "bio": "Phone wall music since program house oil food. Hope commercial well although. Receive enter for carry common sea down."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
