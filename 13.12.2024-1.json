@@ -1,0 +1,25 @@
+{
+    "name": "Brendan Maxwell",
+    "age": 64,
+    "address": {
+        "street": "Snyder Bridge",
+        "city": "Lake Scott",
+        "state": "New Hampshire",
+        "zip": "36130"
+    },
+    "contact": {
+        "phone": "380-546-5240x770",
+        "servicePhone": "800477012"
+    },
+    "birthday": "1961-14-09",
+    "ip": "151.245.7.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother summer sell lead two mind. Contain story heart catch ever. Weight system and move rock able.\nOut concern account service. Reveal dog see quite team term capital leave.",
+        "bio": "Deal look detail later. Affect style word reflect see newspaper. Choice win though environment law. Rest thought east smile enter strong."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
