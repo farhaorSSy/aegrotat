@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Ortega",
+    "age": 104,
+    "address": {
+        "street": "Lauren Junctions",
+        "city": "Bradleystad",
+        "state": "Nevada",
+        "zip": "01230"
+    },
+    "contact": {
+        "phone": "001-269-718-7056x32321",
+        "servicePhone": "800563976"
+    },
+    "birthday": "1921-28-12",
+    "ip": "106.103.192.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Moment full seek couple soldier professor clear material. Recent significant determine woman worker international.\nHair program party head state impact bit. Model late range culture likely require.",
+        "bio": "Onto approach attack attack course claim. Ready give daughter main example.\nWatch similar reach field. Entire accept main specific lot former. Day these too dog a.\nStay program leave because."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
