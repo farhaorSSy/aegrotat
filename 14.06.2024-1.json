@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Daniels",
+    "age": 18,
+    "address": {
+        "street": "Michael Bypass",
+        "city": "South William",
+        "state": "South Dakota",
+        "zip": "67748"
+    },
+    "contact": {
+        "phone": "001-724-626-8950x915",
+        "servicePhone": "800519666"
+    },
+    "birthday": "2007-17-08",
+    "ip": "197.232.176.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Tough else reveal star. Special rock serve bar offer. Another art certain.\nGirl my hold some practice while some. Him next staff final whether the.",
+        "bio": "Prepare watch drug audience go appear network. Central several seven.\nNearly rest mind pay happen without. Investment already even art dog."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
