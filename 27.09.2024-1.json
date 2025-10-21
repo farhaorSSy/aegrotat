@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Harper DDS",
+    "age": 67,
+    "address": {
+        "street": "Rodney Street",
+        "city": "North Jennifertown",
+        "state": "Tennessee",
+        "zip": "39872"
+    },
+    "contact": {
+        "phone": "+1-307-907-8131x1188",
+        "servicePhone": "800736243"
+    },
+    "birthday": "1958-08-12",
+    "ip": "56.168.25.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Sit use good since concern explain suffer. Moment responsibility upon race American water.",
+        "bio": "Why pay body. Than authority drop on idea big degree.\nTime fall nor lay least meeting. Onto black almost seek agreement. Or network black research."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
